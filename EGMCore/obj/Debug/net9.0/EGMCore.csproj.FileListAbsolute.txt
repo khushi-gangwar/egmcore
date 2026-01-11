@@ -1,0 +1,14 @@
+E:\dotnet\EGMCore\EGMCore\bin\Debug\net9.0\EGMCore.exe
+E:\dotnet\EGMCore\EGMCore\bin\Debug\net9.0\EGMCore.deps.json
+E:\dotnet\EGMCore\EGMCore\bin\Debug\net9.0\EGMCore.runtimeconfig.json
+E:\dotnet\EGMCore\EGMCore\bin\Debug\net9.0\EGMCore.dll
+E:\dotnet\EGMCore\EGMCore\bin\Debug\net9.0\EGMCore.pdb
+E:\dotnet\EGMCore\EGMCore\obj\Debug\net9.0\EGMCore.GeneratedMSBuildEditorConfig.editorconfig
+E:\dotnet\EGMCore\EGMCore\obj\Debug\net9.0\EGMCore.AssemblyInfoInputs.cache
+E:\dotnet\EGMCore\EGMCore\obj\Debug\net9.0\EGMCore.AssemblyInfo.cs
+E:\dotnet\EGMCore\EGMCore\obj\Debug\net9.0\EGMCore.csproj.CoreCompileInputs.cache
+E:\dotnet\EGMCore\EGMCore\obj\Debug\net9.0\EGMCore.dll
+E:\dotnet\EGMCore\EGMCore\obj\Debug\net9.0\refint\EGMCore.dll
+E:\dotnet\EGMCore\EGMCore\obj\Debug\net9.0\EGMCore.pdb
+E:\dotnet\EGMCore\EGMCore\obj\Debug\net9.0\EGMCore.genruntimeconfig.cache
+E:\dotnet\EGMCore\EGMCore\obj\Debug\net9.0\ref\EGMCore.dll

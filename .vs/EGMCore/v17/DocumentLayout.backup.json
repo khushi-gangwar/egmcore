@@ -1,0 +1,258 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\dotnet\\EGMCore\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{15556FCC-DE11-41F7-9699-430AC4F96FE9}|EGMCore\\EGMCore.csproj|e:\\dotnet\\egmcore\\egmcore\\egmcore.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{15556FCC-DE11-41F7-9699-430AC4F96FE9}|EGMCore\\EGMCore.csproj|solutionrelative:egmcore\\egmcore.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15556FCC-DE11-41F7-9699-430AC4F96FE9}|EGMCore\\EGMCore.csproj|e:\\dotnet\\egmcore\\egmcore\\domain\\staterules.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15556FCC-DE11-41F7-9699-430AC4F96FE9}|EGMCore\\EGMCore.csproj|solutionrelative:egmcore\\domain\\staterules.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15556FCC-DE11-41F7-9699-430AC4F96FE9}|EGMCore\\EGMCore.csproj|e:\\dotnet\\egmcore\\egmcore\\domain\\machinestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15556FCC-DE11-41F7-9699-430AC4F96FE9}|EGMCore\\EGMCore.csproj|solutionrelative:egmcore\\domain\\machinestate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15556FCC-DE11-41F7-9699-430AC4F96FE9}|EGMCore\\EGMCore.csproj|e:\\dotnet\\egmcore\\egmcore\\domain\\machineevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15556FCC-DE11-41F7-9699-430AC4F96FE9}|EGMCore\\EGMCore.csproj|solutionrelative:egmcore\\domain\\machineevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15556FCC-DE11-41F7-9699-430AC4F96FE9}|EGMCore\\EGMCore.csproj|e:\\dotnet\\egmcore\\egmcore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15556FCC-DE11-41F7-9699-430AC4F96FE9}|EGMCore\\EGMCore.csproj|solutionrelative:egmcore\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12B8E77B-9CBB-4B93-BEFC-3406727F7C3C}|EGMCoreTests\\EGMCoreTests.csproj|e:\\dotnet\\egmcore\\egmcoretests\\domain\\statemachinetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{12B8E77B-9CBB-4B93-BEFC-3406727F7C3C}|EGMCoreTests\\EGMCoreTests.csproj|solutionrelative:egmcoretests\\domain\\statemachinetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15556FCC-DE11-41F7-9699-430AC4F96FE9}|EGMCore\\EGMCore.csproj|e:\\dotnet\\egmcore\\egmcore\\domain\\statemachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15556FCC-DE11-41F7-9699-430AC4F96FE9}|EGMCore\\EGMCore.csproj|solutionrelative:egmcore\\domain\\statemachine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15556FCC-DE11-41F7-9699-430AC4F96FE9}|EGMCore\\EGMCore.csproj|e:\\dotnet\\egmcore\\egmcore\\infrastructure\\auditlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15556FCC-DE11-41F7-9699-430AC4F96FE9}|EGMCore\\EGMCore.csproj|solutionrelative:egmcore\\infrastructure\\auditlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15556FCC-DE11-41F7-9699-430AC4F96FE9}|EGMCore\\EGMCore.csproj|e:\\dotnet\\egmcore\\egmcore\\infrastructure\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15556FCC-DE11-41F7-9699-430AC4F96FE9}|EGMCore\\EGMCore.csproj|solutionrelative:egmcore\\infrastructure\\logger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15556FCC-DE11-41F7-9699-430AC4F96FE9}|EGMCore\\EGMCore.csproj|e:\\dotnet\\egmcore\\egmcore\\core\\billvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15556FCC-DE11-41F7-9699-430AC4F96FE9}|EGMCore\\EGMCore.csproj|solutionrelative:egmcore\\core\\billvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15556FCC-DE11-41F7-9699-430AC4F96FE9}|EGMCore\\EGMCore.csproj|e:\\dotnet\\egmcore\\egmcore\\core\\updatemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15556FCC-DE11-41F7-9699-430AC4F96FE9}|EGMCore\\EGMCore.csproj|solutionrelative:egmcore\\core\\updatemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15556FCC-DE11-41F7-9699-430AC4F96FE9}|EGMCore\\EGMCore.csproj|e:\\dotnet\\egmcore\\egmcore\\core\\ossettingsmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15556FCC-DE11-41F7-9699-430AC4F96FE9}|EGMCore\\EGMCore.csproj|solutionrelative:egmcore\\core\\ossettingsmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15556FCC-DE11-41F7-9699-430AC4F96FE9}|EGMCore\\EGMCore.csproj|e:\\dotnet\\egmcore\\egmcore\\core\\gamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15556FCC-DE11-41F7-9699-430AC4F96FE9}|EGMCore\\EGMCore.csproj|solutionrelative:egmcore\\core\\gamecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{15556FCC-DE11-41F7-9699-430AC4F96FE9}|EGMCore\\EGMCore.csproj|e:\\dotnet\\egmcore\\egmcore\\core\\doorsignalhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{15556FCC-DE11-41F7-9699-430AC4F96FE9}|EGMCore\\EGMCore.csproj|solutionrelative:egmcore\\core\\doorsignalhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 293,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StateMachineTests.cs",
+              "DocumentMoniker": "E:\\dotnet\\EGMCore\\EGMCoreTests\\Domain\\StateMachineTests.cs",
+              "RelativeDocumentMoniker": "EGMCoreTests\\Domain\\StateMachineTests.cs",
+              "ToolTip": "E:\\dotnet\\EGMCore\\EGMCoreTests\\Domain\\StateMachineTests.cs",
+              "RelativeToolTip": "EGMCoreTests\\Domain\\StateMachineTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T12:56:58.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UpdateManager.cs",
+              "DocumentMoniker": "E:\\dotnet\\EGMCore\\EGMCore\\Core\\UpdateManager.cs",
+              "RelativeDocumentMoniker": "EGMCore\\Core\\UpdateManager.cs",
+              "ToolTip": "E:\\dotnet\\EGMCore\\EGMCore\\Core\\UpdateManager.cs",
+              "RelativeToolTip": "EGMCore\\Core\\UpdateManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T06:00:12.672Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuditLogger.cs",
+              "DocumentMoniker": "E:\\dotnet\\EGMCore\\EGMCore\\Infrastructure\\AuditLogger.cs",
+              "RelativeDocumentMoniker": "EGMCore\\Infrastructure\\AuditLogger.cs",
+              "ToolTip": "E:\\dotnet\\EGMCore\\EGMCore\\Infrastructure\\AuditLogger.cs",
+              "RelativeToolTip": "EGMCore\\Infrastructure\\AuditLogger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T05:55:25.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Logger.cs",
+              "DocumentMoniker": "E:\\dotnet\\EGMCore\\EGMCore\\Infrastructure\\Logger.cs",
+              "RelativeDocumentMoniker": "EGMCore\\Infrastructure\\Logger.cs",
+              "ToolTip": "E:\\dotnet\\EGMCore\\EGMCore\\Infrastructure\\Logger.cs",
+              "RelativeToolTip": "EGMCore\\Infrastructure\\Logger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T05:55:10.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MachineEvent.cs",
+              "DocumentMoniker": "E:\\dotnet\\EGMCore\\EGMCore\\Domain\\MachineEvent.cs",
+              "RelativeDocumentMoniker": "EGMCore\\Domain\\MachineEvent.cs",
+              "ToolTip": "E:\\dotnet\\EGMCore\\EGMCore\\Domain\\MachineEvent.cs",
+              "RelativeToolTip": "EGMCore\\Domain\\MachineEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T05:54:00.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StateRules.cs",
+              "DocumentMoniker": "E:\\dotnet\\EGMCore\\EGMCore\\Domain\\StateRules.cs",
+              "RelativeDocumentMoniker": "EGMCore\\Domain\\StateRules.cs",
+              "ToolTip": "E:\\dotnet\\EGMCore\\EGMCore\\Domain\\StateRules.cs",
+              "RelativeToolTip": "EGMCore\\Domain\\StateRules.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T05:53:05.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EGMCore",
+              "DocumentMoniker": "E:\\dotnet\\EGMCore\\EGMCore\\EGMCore.csproj",
+              "RelativeDocumentMoniker": "EGMCore\\EGMCore.csproj",
+              "ToolTip": "E:\\dotnet\\EGMCore\\EGMCore\\EGMCore.csproj",
+              "RelativeToolTip": "EGMCore\\EGMCore.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-11T05:51:41.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OSSettingsManager.cs",
+              "DocumentMoniker": "E:\\dotnet\\EGMCore\\EGMCore\\Core\\OSSettingsManager.cs",
+              "RelativeDocumentMoniker": "EGMCore\\Core\\OSSettingsManager.cs",
+              "ToolTip": "E:\\dotnet\\EGMCore\\EGMCore\\Core\\OSSettingsManager.cs",
+              "RelativeToolTip": "EGMCore\\Core\\OSSettingsManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T05:40:32.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "BillValidator.cs",
+              "DocumentMoniker": "E:\\dotnet\\EGMCore\\EGMCore\\Core\\BillValidator.cs",
+              "RelativeDocumentMoniker": "EGMCore\\Core\\BillValidator.cs",
+              "ToolTip": "E:\\dotnet\\EGMCore\\EGMCore\\Core\\BillValidator.cs",
+              "RelativeToolTip": "EGMCore\\Core\\BillValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T05:33:53.998Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DoorSignalHandler.cs",
+              "DocumentMoniker": "E:\\dotnet\\EGMCore\\EGMCore\\Core\\DoorSignalHandler.cs",
+              "RelativeDocumentMoniker": "EGMCore\\Core\\DoorSignalHandler.cs",
+              "ToolTip": "E:\\dotnet\\EGMCore\\EGMCore\\Core\\DoorSignalHandler.cs",
+              "RelativeToolTip": "EGMCore\\Core\\DoorSignalHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T05:32:36.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GameController.cs",
+              "DocumentMoniker": "E:\\dotnet\\EGMCore\\EGMCore\\Core\\GameController.cs",
+              "RelativeDocumentMoniker": "EGMCore\\Core\\GameController.cs",
+              "ToolTip": "E:\\dotnet\\EGMCore\\EGMCore\\Core\\GameController.cs",
+              "RelativeToolTip": "EGMCore\\Core\\GameController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T05:31:24.372Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MachineState.cs",
+              "DocumentMoniker": "E:\\dotnet\\EGMCore\\EGMCore\\Domain\\MachineState.cs",
+              "RelativeDocumentMoniker": "EGMCore\\Domain\\MachineState.cs",
+              "ToolTip": "E:\\dotnet\\EGMCore\\EGMCore\\Domain\\MachineState.cs",
+              "RelativeToolTip": "EGMCore\\Domain\\MachineState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T05:29:18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StateMachine.cs",
+              "DocumentMoniker": "E:\\dotnet\\EGMCore\\EGMCore\\Domain\\StateMachine.cs",
+              "RelativeDocumentMoniker": "EGMCore\\Domain\\StateMachine.cs",
+              "ToolTip": "E:\\dotnet\\EGMCore\\EGMCore\\Domain\\StateMachine.cs",
+              "RelativeToolTip": "EGMCore\\Domain\\StateMachine.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T05:22:27.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\dotnet\\EGMCore\\EGMCore\\Program.cs",
+              "RelativeDocumentMoniker": "EGMCore\\Program.cs",
+              "ToolTip": "E:\\dotnet\\EGMCore\\EGMCore\\Program.cs",
+              "RelativeToolTip": "EGMCore\\Program.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAQwBIAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-11T05:21:17.084Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
